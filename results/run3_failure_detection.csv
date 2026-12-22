@@ -1,0 +1,16 @@
+model,method,failures,caught_pct,false_alarm_pct
+baseline,MC dropout uncertainty,393,21.119592875318066,8.896210873146623
+baseline,plausibility check (output),393,49.61832061068702,0.0
+baseline,ghosting detector (input),393,72.51908396946564,2.800658978583196
+baseline,plausibility + ghosting detector,393,84.7328244274809,2.800658978583196
+baseline,all three,393,91.6030534351145,11.202635914332784
+robust_fixed,MC dropout uncertainty,194,42.78350515463917,15.88089330024814
+robust_fixed,plausibility check (output),194,37.628865979381445,0.0
+robust_fixed,ghosting detector (input),194,94.3298969072165,14.764267990074442
+robust_fixed,plausibility + ghosting detector,194,94.3298969072165,14.764267990074442
+robust_fixed,all three,194,94.3298969072165,22.95285359801489
+robust_random,MC dropout uncertainty,224,79.01785714285714,16.3659793814433
+robust_random,plausibility check (output),224,8.482142857142858,0.0
+robust_random,ghosting detector (input),224,86.16071428571429,14.04639175257732
+robust_random,plausibility + ghosting detector,224,86.16071428571429,14.04639175257732
+robust_random,all three,224,86.16071428571429,20.618556701030926
