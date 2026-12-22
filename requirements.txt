@@ -1,0 +1,10 @@
+# Package and tests (CPU is enough)
+numpy>=1.24
+opencv-python-headless>=4.8
+pytest>=7
+# Reading NIfTI scans (scripts/check_scan.py, notebooks)
+nibabel>=5
+# Notebooks only (installed automatically on Kaggle)
+pandas>=2
+matplotlib>=3.7
+# torch, segmentation-models-pytorch, huggingface_hub: installed inside the notebooks
