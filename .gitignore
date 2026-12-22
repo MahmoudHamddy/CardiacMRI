@@ -1,0 +1,18 @@
+# data and model weights never go on GitHub
+data/
+acdc/
+*.nii
+*.nii.gz
+*.pt
+*.pth
+*.onnx
+*.zip
+# local environments and secrets
+Venv/
+venv/
+.venv/
+kaggle.json
+.env
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
